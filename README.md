@@ -1,4 +1,4 @@
-# Emergency Reporting System (Backend API)
+# Emergency Reporting System
 
 A high-performance, secure PHP RESTful API engineered to handle real-time emergency reporting, location tracking, and incident triage. This backend powers mobile and web applications used by citizens and emergency responders.
 
